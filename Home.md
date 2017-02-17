@@ -38,3 +38,13 @@ You can also open a shell at your working directory by going through the menus _
 **how do i get changes from the original repo?** 
 * https://help.github.com/articles/configuring-a-remote-for-a-fork/
 * https://help.github.com/articles/syncing-a-fork/
+
+**whoops, i broke it**
+* https://github.com/blog/2019-how-to-undo-almost-anything-with-git
+
+**merge conflict**
+* https://help.github.com/articles/about-merge-conflicts/
+
+**anything else**
+* good luck 😹😹😹😹😹😹😹😹 
+
