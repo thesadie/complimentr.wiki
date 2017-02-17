@@ -1,7 +1,6 @@
-Welcome to the compliments wiki!
+# Welcome to the compliments repo wiki! (you look great by the way 👍 )
 
-
-# Getting Started
+This is a repo made for people to practice using Github with RStudio
 
 ## Github
 * Create a directory named ‘Github’ someplace handy on your computer, this will be the directory you will save your clone of this silly R function
@@ -23,9 +22,19 @@ Welcome to the compliments wiki!
 
 There will now be a Git tab in your panes, you can use this pane to interact with github.
 
-You can also open a shell at your working directory by going through the menus Tools > Shell, this is convenient for none GUI interactions with git you will have to do sometimes.
+You can also open a shell at your working directory by going through the menus _Tools > Shell_, this is convenient for none GUI interactions with git you will have to do sometimes.
+
+## Now what?
+1. Change some code and save 
+2. Look at the git pane, you should see the file you changed 
+3. Diff or Commit, leave a message
+4. Push changes back to your github repo
+5. Pull request so that your changes can go join your friends' changes
 
 ## HELP
-https://help.github.com/articles/github-glossary/
-https://help.github.com/articles/configuring-a-remote-for-a-fork/
-https://help.github.com/articles/syncing-a-fork/
+**what are any of these words?**
+* https://help.github.com/articles/github-glossary/
+
+**how do i get changes from the original repo?** 
+* https://help.github.com/articles/configuring-a-remote-for-a-fork/
+* https://help.github.com/articles/syncing-a-fork/
