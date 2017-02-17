@@ -1,15 +1,15 @@
-# Welcome to the compliments repo wiki! (you look great by the way 👍 )
+# Welcome to the complimentr repo wiki! (you look great by the way 👍 )
 
 This is a repo made for people to practice using Github with RStudio
 
 ## Github
 * Create a directory named ‘Github’ someplace handy on your computer, this will be the directory you will save your clone of this silly R function
 * Sign in to github
-* go to https://github.com/thesadie/compliments, click _Fork_ button (upper right) to create your own branch of the repo
-* Go to your profile, click on the _Repositories_ tab and you should now see a _compliments_ repository, click on it
+* go to https://github.com/thesadie/complimentr, click _Fork_ button (upper right) to create your own branch of the repo
+* Go to your profile, click on the _Repositories_ tab and you should now see a _complimentr_ repository, click on it
 * there is a _Clone or download_ green button, click on it and copy url 
 
-      example : _‘https://github.com/YOUR_USER_NAME/compliments.git’_
+      example : _‘https://github.com/YOUR_USER_NAME/complimentr.git’_
 
 ## RStudio 
 * Create a new project 
