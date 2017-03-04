@@ -36,6 +36,8 @@ Your `master` branch _should_ be the stable, deployable version of the code. You
 
 Create a new branch and enter it in one step `git checkout -b [my-bright-idea]`  
 
+If you want to use the push pull buttons in the git pane of R Studio `git push --set-upstream origin [my-bright-idea]`
+
 Write code, commit often, test for bugs... Once you are happy with the changes you will want to push these edits to your remote repo `git push origin [my-bright-idea]`. I pull changes from `origin` first if I know my branch is not in sync `git pull origin [my-bright-idea]`  
 
 Merge changes with your master branch  
