@@ -55,6 +55,9 @@ Now that your branch has been merged with master, delete it `git branch -d [my-b
 * glossary https://help.github.com/articles/github-glossary/
 * git shell commands https://git-scm.com/docs
 
+**i don't want to keep typing in my password**
+* http://r-pkgs.had.co.nz/git.html#git-init
+
 **how do i get changes from the original repo i forked?** 
 * https://help.github.com/articles/configuring-a-remote-for-a-fork/
 * https://help.github.com/articles/syncing-a-fork/
