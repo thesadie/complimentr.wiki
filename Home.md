@@ -31,9 +31,27 @@ You can also open a shell at your working directory by going through the menus _
 4. Push changes back to your github repo
 5. Pull request so that your changes can go join your friends' changes
 
+## Branching Workflow
+Your `master` branch _should_ be the stable, deployable version of the code. You create branches off `master` to develop all your great ideas. Here is a simplified workflow with the commands to enter in your shell:
+
+Create a new branch and enter it in one step `git checkout -b [my-bright-idea]`  
+
+Write code, commit often, test for bugs... Once you are happy with the changes you will want to push these edits to your remote repo `git push origin [my-bright-idea]`. I pull changes from `origin` first if I know my branch is not in sync `git pull origin [my-bright-idea]`  
+
+Merge changes with your master branch  
+
+    git checkout master  
+
+    git pull origin master  
+   
+    git merge [my-bright-idea]
+
+Now that your branch has been merged with master, delete it `git branch -d [my-bright-idea]`
+
 ## HELP
 **what are any of these words?**
-* https://help.github.com/articles/github-glossary/
+* glossary https://help.github.com/articles/github-glossary/
+* git shell commands https://git-scm.com/docs
 
 **how do i get changes from the original repo?** 
 * https://help.github.com/articles/configuring-a-remote-for-a-fork/
